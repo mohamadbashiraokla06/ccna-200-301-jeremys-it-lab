@@ -139,7 +139,7 @@ ccna-200-301-jeremys-it-lab/
 | 03 | Day 3 | OSI Model (TCP/IP) | Packet Tracer (`.pkt`) | [Open](./01-network-fundamentals-and-cli/day-03-osi-model-tcp-ip) | ✅ Done |
 | 04 | Day 4 | Basic Device Security (Intro to CLI) | Packet Tracer (`.pkt`) | [Open](./01-network-fundamentals-and-cli/day-04-basic-device-security-cli) | ✅ Done |
 | 05 | Day 6 | Analyzing Ethernet Switching | Packet Tracer (`.pkt`) | [Open](./01-network-fundamentals-and-cli/day-06-analyzing-ethernet-switching) | ✅ Done |
-| 06 | Day 8 | Configuring IPv4 Addresses | Packet Tracer (`.pkt`) | [Open](./01-network-fundamentals-and-cli/day-08-configuring-ipv4-addresses) | ⬜ Pending |
+| 06 | Day 8 | Configuring IPv4 Addresses | Packet Tracer (`.pkt`) | [Open](./01-network-fundamentals-and-cli/day-08-configuring-ipv4-addresses) | ✅ Done |
 | 07 | Day 9 | Configuring Switch Interfaces | Packet Tracer (`.pkt`) | [Open](./01-network-fundamentals-and-cli/day-09-configuring-switch-interfaces) | ⬜ Pending |
 
 ### 02 — Routing Basics & VLSM
