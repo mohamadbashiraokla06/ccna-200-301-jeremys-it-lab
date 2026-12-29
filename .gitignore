@@ -1,0 +1,47 @@
+# --- Cisco Packet Tracer ---
+# Track .pkt and .pka files; ignore backups, temp, and lock files
+*.pkt.bak
+*.pka.bak
+*.bak
+*.tmp
+*.lock
+*.~*
+
+# --- Wireshark / Packet Captures ---
+# Ignore raw captures by default (large size & potential sensitive traffic)
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+# Uncomment to track a small, sanitized Day 30 capture:
+# !05-ipv6-and-traffic-analysis/day-30-wireshark-demo-tcp-udp/*.pcapng
+# Personal Wireshark profiles
+colorfilters
+preferences
+
+# --- Virtual Machines (Day 48 Kali Linux / Day 54 VirtualBox) ---
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+*.vbox
+*.vbox-prev
+*.sav
+
+# --- Logs & Local Secrets ---
+*.log
+.env
+*.pem
+*.key
+
+# --- Windows / macOS / Editors ---
+Thumbs.db
+Desktop.ini
+*.lnk
+.DS_Store
+.vscode/
+*.swp
