@@ -81,3 +81,17 @@ A running log of technical issues, Packet Tracer version quirks, and Git errors 
      ```
   5. Click **Capture / Forward** and watch the **`Event List`** table (not only the canvas icons).
 - **Status:** Resolved ✅
+---
+
+## 6. Ping Failed Despite Valid Router Configs (`PC1` Gateway Typo) — Day 11 Lab 1
+
+- **Symptom:** `ping 192.168.3.1` from `PC1` failed even though `show ip interface brief` showed `up / up` on `R1`, `R2`, and `R3` and `show ip route` showed valid routes on all three routers.
+- **Root Cause:** `ipconfig` on `PC1` showed a typo in the **Default Gateway** (`192.186.1.254` instead of `192.168.1.254`). `PC2` was configured correctly (`192.168.3.254`). Because `PC1` pointed to a nonexistent gateway, off-subnet traffic never reached `R1`.
+- **Secondary Note (`R2` Static Route):** Configuring `ip route 192.168.1.0 255.255.255.0 GigabitEthernet0/0` marked the remote subnet as `directly connected`, causing reliance on Proxy ARP across the Ethernet link. Replacing it requires explicitly removing the old entry first:
+  ```ios
+  no ip route 192.168.1.0 255.255.255.0 GigabitEthernet0/0
+  ip route 192.168.1.0 255.255.255.0 192.168.12.1
+  ```
+- **Resolution:** Corrected `PC1`'s Default Gateway to `192.168.1.254` and re-verified `ping 192.168.3.1` succeeded.
+- **Lesson Learned:** Always verify **end-host** `ipconfig` settings alongside router `show ip interface brief` and `show ip route` — transposed octets (`186` vs `168`) are easy to overlook visually.
+- **Status:** Resolved ✅
