@@ -95,3 +95,15 @@ A running log of technical issues, Packet Tracer version quirks, and Git errors 
 - **Resolution:** Corrected `PC1`'s Default Gateway to `192.168.1.254` and re-verified `ping 192.168.3.1` succeeded.
 - **Lesson Learned:** Always verify **end-host** `ipconfig` settings alongside router `show ip interface brief` and `show ip route` — transposed octets (`186` vs `168`) are easy to overlook visually.
 - **Status:** Resolved ✅
+---
+
+## 7. Static Route Removal vs. Interface IP Overwrite (Load-Balancing Pitfall) — Day 11 Lab 2
+
+- **Context:** Intentional 3-fault troubleshooting lab on the Day 11 topology (`R1`: wrong next-hop `192.168.12.3`; `R2`: wrong exit interface `g0/0`; `R3`: wrong `G0/0` IP `192.168.23.3`).
+- **Key Pitfall (`R2`):** Adding the corrected static route (`ip route 192.168.3.0 255.255.255.0 g0/1`) **without** removing the incorrect route (`g0/0`) keeps **both** entries in the routing table, causing the router to **load balance** traffic across both the valid and broken paths.
+- **IOS Contrast (`R3`):** Configuring `ip address 192.168.13.3 255.255.255.0` on `g0/0` **automatically replaces** `192.168.23.3` — no `no ip address` command is needed beforehand.
+- **Fast Cleanup Workflow:**
+  1. Run `show running-config | include ip route` to print the exact route line.
+  2. Copy and paste the line in Global Config mode, press `Ctrl + A`, type `no `, and press Enter.
+  3. Confirm removal with `do show ip route` before saving with `write memory`.
+- **Status:** Resolved ✅
