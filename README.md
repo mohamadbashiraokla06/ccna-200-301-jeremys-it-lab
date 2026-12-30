@@ -41,14 +41,14 @@ Each lab folder holds the Packet Tracer topology (`.pkt` / `.pka`), CLI notes, v
 | Module | Topic | Labs | Completed |
 | :--- | :--- | :---: | :---: |
 | [01](#01--network-fundamentals--cli) | Network Fundamentals & CLI | 7 | `7 / 7` |
-| [02](#02--routing-basics--vlsm) | Routing Basics & VLSM | 4 | `2 / 4` |
+| [02](#02--routing-basics--vlsm) | Routing Basics & VLSM | 4 | `3 / 4` |
 | [03](#03--layer-2-switching--redundancy) | Layer 2 Switching & Redundancy | 8 | `0 / 8` |
 | [04](#04--dynamic-routing--fhrp) | Dynamic Routing & FHRP | 6 | `0 / 6` |
 | [05](#05--ipv6--traffic-analysis) | IPv6 & Traffic Analysis | 4 | `0 / 4` |
 | [06](#06--acls--ip-services) | ACLs & IP Services | 14 | `0 / 14` |
 | [07](#07--network-security--architectures) | Network Security & Architectures | 7 | `0 / 7` |
 | [08](#08--wireless-lan-wlc) | Wireless LAN (WLC) | 1 | `0 / 1` |
-| **Subtotal** | **Course Labs** | **51** | **`9 / 51`** |
+| **Subtotal** | **Course Labs** | **51** | **`10 / 51`** |
 | [09](#09--capstone-ccna-mega-lab) | CCNA Mega Lab (Capstone) | 9 Parts | `0 / 9` |
 
 ---
@@ -148,7 +148,7 @@ ccna-200-301-jeremys-it-lab/
 | :---: | :--- | :--- | :--- | :--- | :---: |
 | 08 | Day 11 (Lab 1) | Configuring Static Routes | Packet Tracer (`.pkt`) | [Open](./02-routing-basics-and-vlsm/day-11-lab1-configuring-static-routes) | ✅ Done  |
 | 09 | Day 11 (Lab 2) | Troubleshooting Static Routes | Packet Tracer (`.pkt`) | [Open](./02-routing-basics-and-vlsm/day-11-lab2-troubleshooting-static-routes) | ✅ Done |
-| 10 | Day 12 | Life of a Packet | Packet Tracer (`.pkt`) | [Open](./02-routing-basics-and-vlsm/day-12-life-of-a-packet) | ⬜ Pending |
+| 10 | Day 12 | Life of a Packet | Packet Tracer (`.pkt`) | [Open](./02-routing-basics-and-vlsm/day-12-life-of-a-packet) | ✅ Done |
 | 11 | Day 15 | Subnetting (VLSM) | Packet Tracer (`.pkt`) | [Open](./02-routing-basics-and-vlsm/day-15-subnetting-vlsm) | ⬜ Pending |
 
 ### 03 — Layer 2 Switching & Redundancy
